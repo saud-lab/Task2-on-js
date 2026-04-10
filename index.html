@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Login</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+
+    <style>
+        *{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .container{
+            margin: 100px auto;
+            height: fit-content;
+            width: 500px;
+            border: 0px solid black;
+            border-radius: 10px;
+            box-shadow: 2px 4px 8px black;
+            padding: 15px;
+            background-color: gainsboro;
+        }
+        h2{
+            text-decoration: underline;
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+<form>
+    <h2>LOGIN FORM</h2>
+  <div class="mb-3">
+    <label for="Email" class="form-label">Email address</label>
+    <input type="text" class="form-control" id="Email" aria-describedby="emailHelp">
+  </div>
+  <div class="mb-3">
+    <label for="Password" class="form-label">Password</label>
+    <input type="password" class="form-control" id="Password">
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+  </div>
+  <button type="button" class="btn btn-primary" onclick="login()">Login</button><br>
+  <center><a href="./signUP.html" style="text-align: center; text-decoration: none;">Sign Up</a></center>
+</form>
+</div>
+
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+        <script src="./app.js"></script>
+</body>
+</html>
